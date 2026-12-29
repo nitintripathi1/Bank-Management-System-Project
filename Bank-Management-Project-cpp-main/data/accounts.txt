@@ -1,0 +1,7 @@
+1001|Rajan Soni|Village: hariharPur, Kaptanganj, Basti, 272131|1344172939|16500|Savings|1
+1002|Om Tripathi|Basti, 272131|1522269912|5800|Savings|1
+1003|Hrishabh KasauDhan|Bhabhnan Basti, 272131|1795873577|8500|Savings|1
+1004|Pranjal Tripathi|Babhnan Gonda 201310|2474372269|10000|Savings|1
+1005|Shashwat pandey|Barhar kala, Harraiya Basti, 272161|1504071813|15000|Savings|1
+1006|Raj Wardhan Singh|JaunPur, uttar pradesh|1179131675|10000|Savings|1
+1007|Rajesh|Greater NOIDA|4238239896|3512|Savings|1
